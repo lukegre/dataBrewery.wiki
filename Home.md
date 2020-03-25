@@ -2,7 +2,7 @@ The vision is to create a tool that easily downloads data from a remote storage 
 
 This will help to make earth science reproducible and speed up the data processing. 
 
-## Current structure
+## Current structure (dev branch)
 - `catalog.py` has functions to process the config yaml files that contain data sources, login info, save dest etc.
 - `download.py` has modules/classes to download data from pretty much any URL: FTP, SFTP, HTTP, HTTPS with auth. 
 - `core.py` the main classes that the user accesses data. Two classes: 
