@@ -1,4 +1,4 @@
-I would like to create a tool that easily downloads data from a remote storage location and serve it locally as processed data. If that processed data is not present, the tool will download the relevant data and perform the processing steps. 
+The vision is to create a tool that easily downloads data from a remote storage location and serve it locally as processed data. If that processed data is not present, the tool will download the relevant data and perform the processing steps. 
 
 This will help to make earth science reproducible and speed up the data processing. 
 
